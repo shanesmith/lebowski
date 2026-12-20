@@ -13,6 +13,10 @@ module Lebowski
     ]
 
     GROUP = {
+      "Crave" => [
+        "Crave",
+        "Crave Amazon Channel"
+      ],
       "Starz" => [
         "Crave Starz",
         "Starz Amazon Channel"
